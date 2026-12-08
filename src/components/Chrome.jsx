@@ -91,6 +91,7 @@ export function Footer() {
       </div>
       <p>{t.footer.credit}</p>
       <p className="muted">{t.footer.rights}</p>
+      <p className="muted"><a href="./gizlilik-politikasi/">Gizlilik politikası</a></p>
     </footer>
   )
 }
