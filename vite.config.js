@@ -12,6 +12,7 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         privacy: fileURLToPath(new URL('./gizlilik-politikasi/index.html', import.meta.url)),
+        privacyEn: fileURLToPath(new URL('./privacy-policy/index.html', import.meta.url)),
       },
     },
   },
